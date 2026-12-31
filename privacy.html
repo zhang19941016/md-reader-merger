@@ -1,20 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MD阅读合并器隐私说明</title>
-<style>
-  body{margin:0;background:#fff;color:#17283a;font:17px/1.75 "Segoe UI","Microsoft YaHei",sans-serif}
-  main{max-width:740px;margin:auto;padding:40px 24px}h1{font-size:30px}h2{font-size:21px}a{color:#185a9d}
-</style>
-<main>
-  <h1>MD阅读合并器隐私说明</h1>
-  <h2>文档和本机记录</h2>
-  <p>软件在设备上处理您选取的文档、图片和导出文件。为方便使用，软件在本机保存设置、最近文件路径和未保存的恢复记录。这些内容不会随版本检查上传。您可从最近文件列表移除记录，也可在软件中放弃恢复记录。</p>
-  <h2>更新与下载</h2>
-  <p>公开发行版会通过 HTTPS 读取对应渠道的版本清单，并在本机比较版本。版本检查不发送文档、文件名、最近文件列表或恢复内容。托管服务处理网络请求时可能产生 IP 地址、请求时间等访问日志。下载安装或使用 Microsoft Store 时，由相应平台处理其服务所需信息。</p>
-  <h2>反馈</h2>
-  <p>如果您主动通过电子邮件反馈，开发者会使用收到的邮件地址和内容处理该问题。请仅发送复现问题所需的信息。可联系 <a href="mailto:470554287@qq.com">470554287@qq.com</a> 咨询隐私或请求删除您通过邮件提供的信息。</p>
-  <p><a href="index.html">返回软件页面</a></p>
-</main>
-</html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>隐私说明 · Markdown 可视化编辑器 | Privacy</title><meta name="description" content="本地文档、草稿恢复、版本检查与反馈说明。"><style>
+*{box-sizing:border-box}
+:root{font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;color:#132941;--blue:#115abb;--line:#dce6f1}
+body,h1,h2,p,figure{margin:0}
+body{background:linear-gradient(#f2f7fe,white 760px)}
+main,header,footer{max-width:1160px;margin:auto;padding:0 5%}
+header,footer,nav,.brand,.actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding-block:24px}
+header{border-bottom:1px solid var(--line)}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:#063477}
+a:focus-visible{outline:3px solid #d58612;outline-offset:5px}
+.brand{font-size:17px;font-weight:650;gap:10px;text-decoration:none;color:#132941}
+.brand svg{width:34px;height:34px}
+nav{font-size:15px;gap:22px}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{text-align:center;padding:52px 0 34px}
+.version{font-size:14px;letter-spacing:.045em;color:#295898;font-weight:650}
+h1{font-size:clamp(32px,5.1vw,60px);line-height:1.23;letter-spacing:-.038em;margin:12px 0 16px;text-wrap:balance}
+p{color:#445b73}
+.hero>p{max-width:750px;margin:auto;text-wrap:pretty;font-size:18px}
+.actions{justify-content:center;margin:26px 0 14px;gap:12px}
+.actions a{padding:10px 20px;border-radius:9px;text-decoration:none;background:white;border:1px solid #b4c9df;font-weight:600}
+.actions .primary{color:white;background:var(--blue);border-color:var(--blue)}
+.actions .primary:hover{background:#073b87}
+.actions a:hover{border-color:#115abb}
+small{font-size:14px;color:#4a6179}
+figure{max-width:990px;margin:auto}
+img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #cbd9e8;box-shadow:0 14px 40px #24447716}
+figcaption{margin-top:16px;font-size:14px;text-align:center;color:#4a6179}
+section{padding-block:48px}
+h2{font-size:clamp(23px,3vw,32px);line-height:1.35;margin-bottom:12px;letter-spacing:-.018em}
+.split{display:grid;grid-template-columns:1fr 1.6fr;gap:5%;align-items:center}
+p+p,li+li{margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:6%;border-top:1px solid var(--line)}
+.grid h2,article h2{font-size:23px}
+article{max-width:740px;margin:auto;padding:40px 0}
+article h1{font-size:36px}
+article h2{margin-top:32px}
+footer{font-size:14px;border-top:1px solid var(--line)}
+#en:not(:target),#en:target~#zh{display:none}
+@media(max-width:760px){.split,.grid{display:block}.split figure,.grid div+div{margin-top:24px}section{padding-block:32px}.hero{padding:30px 0}.hero>p{font-size:16px}header,footer{padding-block:16px}header{gap:12px}nav{gap:18px}.brand{font-size:16px}.actions a{width:100%;padding:10px}.hero small{display:block}h1{letter-spacing:-.025em}article h1{font-size:29px}}
+</style></head>
+<body><div id="en" lang="en"><header><a class="brand" href="./#en"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#115abb"/><path d="M10 13h15v18H10z" fill="#92c8ff"/><path d="M15 8h15v18H15z" fill="#fff"/><path d="M18 14h9m-9 4h9m-9 4h6" stroke="#115abb" stroke-width="2"/></svg>Markdown Visual Editor</a><nav aria-label="Navigation"><a class="" href="./#en">Home</a><a class="" href="mailto:470554287@qq.com">Support</a><a class="" href="#zh">简体中文</a></nav></header><main><article><h1>Privacy notice</h1><p>Markdown Visual Editor · Updated December 31, 2026</p><h2>Documents and local records</h2><p>The app processes documents, images and exports on your device without an account. Settings, recent file paths, editing positions and recovery drafts are stored locally. You can remove recent entries or discard recovery data you no longer need. Hidden unavailable entries may still be stored.</p><h2>Checking for updates</h2><p>Checks are manual by default. You can turn automatic checks on or off in Settings → General. When enabled, the app checks at most once per day. It retrieves a version manifest over HTTPS from GitHub Pages and verifies the signatures and compares versions locally. Requests exclude documents, file names, paths, recent entries and drafts. The host may receive your IP address and request time.</p><h2>Downloads and support</h2><p>GitHub or Microsoft Store processes requests for this site or downloads under its own policies. If you email support, your address and message are used to resolve the issue. Remove personal details from examples. For questions or to request deletion of information sent by email, contact <a class="" href="mailto:470554287@qq.com">470554287@qq.com</a>.</p></article></main><footer><a class="" href="./#en">Home</a><a class="" href="https://github.com/zhang19941016/md-reader-merger">GitHub</a><a class="" href="mailto:470554287@qq.com">470554287@qq.com</a></footer></div><div id="zh" lang="zh-CN"><header><a class="brand" href="./"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#115abb"/><path d="M10 13h15v18H10z" fill="#92c8ff"/><path d="M15 8h15v18H15z" fill="#fff"/><path d="M18 14h9m-9 4h9m-9 4h6" stroke="#115abb" stroke-width="2"/></svg>Markdown 可视化编辑器</a><nav aria-label="页面导航"><a class="" href="./">首页</a><a class="" href="mailto:470554287@qq.com">反馈</a><a class="" href="#en">English</a></nav></header><main><article><h1>隐私说明</h1><p>Markdown 可视化编辑器 · 更新于 2026 年 12 月 31 日</p><h2>文档和本机记录</h2><p>应用在本机处理你选择的文档、图片和导出文件，无需注册。设置、最近文件路径、编辑位置和未保存的草稿恢复记录保存在本机。可以移除最近文件记录，或在确认不再需要后放弃恢复记录。失效的最近文件默认隐藏，隐藏后记录仍可能保留。</p><h2>检查更新</h2><p>默认仅在你手动检查时联网查询版本。在设置 → 通用中可开启或关闭自动检查。开启后，应用每天最多自动检查一次。它通过 HTTPS 从 GitHub Pages 获取版本清单，在本机验证签名并比较版本。检查请求不发送文档、文件名、路径、最近文件列表或草稿。托管方可能收到 IP 地址和请求时间等网络信息。</p><h2>下载与反馈</h2><p>访问官网或下载软件时，GitHub 或 Microsoft Store 按各自的规则处理网络请求。主动发邮件反馈时，你的邮件地址和内容用于处理问题。请仅提供必要信息，隐去个人资料。咨询或请求删除你通过邮件提供的信息，请联系 <a class="" href="mailto:470554287@qq.com">470554287@qq.com</a>。</p></article></main><footer><a class="" href="./">返回首页</a><a class="" href="https://github.com/zhang19941016/md-reader-merger">GitHub</a><a class="" href="mailto:470554287@qq.com">470554287@qq.com</a></footer></div></body></html>

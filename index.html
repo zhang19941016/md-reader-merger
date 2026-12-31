@@ -1,57 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="MD阅读合并器是 Windows 上的 Markdown 阅读、编辑与合并工具。支持多标签、拖动排序与合并、导出 Word 和 PDF。">
-<title>MD阅读合并器 · Markdown 阅读、编辑与合并</title>
-<style>
-  body{margin:0;background:#f5f7fa;color:#17283a;font:17px/1.7 "Segoe UI","Microsoft YaHei",sans-serif}
-  main{max-width:920px;margin:auto;padding:40px 24px}
-  h1{margin:0;font-size:clamp(30px,6vw,44px);line-height:1.2}h2{margin:36px 0 8px;font-size:24px}p{margin:8px 0 16px}
-  .download{margin-top:24px;padding:20px;background:#eaf1fb;border:1px solid #b6cce7;border-radius:10px}
-  .download h2{margin:0}.download p:last-child{margin-bottom:0}.cta{display:inline-block;padding:8px 14px;border-radius:6px;background:#185a9d;color:white;font-weight:600}
-  a{color:#185a9d}a:focus-visible{outline:2px solid #185a9d;outline-offset:4px}
-  figure{margin:16px 0 24px}img{display:block;width:100%;height:auto;border:1px solid #d6dfe9;border-radius:8px}figcaption{margin-top:6px}
-  li{margin-bottom:8px}footer{margin-top:28px;padding-top:14px;border-top:1px solid #d6dfe9}
-</style>
-<main>
-  <h1>MD阅读合并器</h1>
-  <p>在 Windows 上打开、编辑和阅读 Markdown，也能把多份 <code>.md</code> 文档拖动排序后合成一份。</p>
-  <section class="download" aria-labelledby="download">
-    <h2 id="download">下载与安装</h2>
-    <p><strong>v2.3.1 已在 Microsoft Store 免费上架。</strong></p>
-    <p>支持 Windows 10 / 11 64 位（x64）。打开商店产品页，点击「获取」或「安装」。</p>
-    <p><a class="cta" href="https://apps.microsoft.com/detail/9P6BR4B44BN5">从 Microsoft Store 免费下载</a></p>
-  </section>
-  <section aria-labelledby="changes">
-    <h2 id="changes">v2.3.1 更新</h2>
-    <ul>
-      <li>支持简体中文与英文，在设置里切换语言、选择本机字体。</li>
-      <li>支持将 TXT、Word（DOCX）导入为可编辑副本。</li>
-      <li>支持浮动查找和替换、打印预览，以及可选的自动保存。</li>
-      <li>本地文档可离线阅读、编辑和合并。</li>
-    </ul>
-    <p><a href="https://github.com/zhang19941016/md-reader-merger/releases">查看版本发布记录</a></p>
-  </section>
-  <section aria-labelledby="guide">
-    <h2 id="guide">怎么用</h2>
-    <ol>
-      <li><strong>阅读与编辑。</strong>在首页点「打开文件」，选择一个或多个 Markdown 文件，再用标签、目录或查找定位内容。</li>
-      <li><strong>合并。</strong>在首页进入合并流程，加入文件，拖动调整顺序并预览，再点「合并并进入编辑器」。</li>
-      <li><strong>保存与导出。</strong>按 <kbd>Ctrl+Shift+S</kbd> 另存为新文件，也可以导出 Markdown、HTML、TXT、PDF 或 Word（DOCX）。</li>
-    </ol>
-  </section>
-  <section aria-labelledby="screens">
-    <h2 id="screens">界面预览</h2>
-    <figure><img src="reader.png" width="1920" height="1080" alt="左侧是文档目录，上方有两个文档标签"><figcaption>在同一窗口阅读多份文档</figcaption></figure>
-    <figure><img src="merge.png" width="1920" height="1080" loading="lazy" alt="左侧排列待合并文件，右侧展示合并预览"><figcaption>确认顺序和内容后再合并</figcaption></figure>
-  </section>
-  <section aria-labelledby="support">
-    <h2 id="support">更新与反馈</h2>
-    <p>Microsoft Store 版可通过商店更新，也可以在应用的「帮助 → 检查更新」中手动查询。文档在本机处理。</p>
-    <p>反馈时可附上软件版本、Windows 版本和问题截图。请使用可公开的样例。</p>
-  </section>
-  <footer><a href="privacy.html">隐私说明</a> · <a href="mailto:470554287@qq.com">反馈邮箱 470554287@qq.com</a></footer>
-</main>
-</html>
-
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Markdown 可视化编辑器 | Markdown Visual Editor</title><meta name="description" content="Windows 上的可视化 MD 编辑器。粘贴、排版、离线编辑、多文件合并，导出 Word 和 PDF。"><style>
+*{box-sizing:border-box}
+:root{font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;color:#132941;--blue:#115abb;--line:#dce6f1}
+body,h1,h2,p,figure{margin:0}
+body{background:linear-gradient(#f2f7fe,white 760px)}
+main,header,footer{max-width:1160px;margin:auto;padding:0 5%}
+header,footer,nav,.brand,.actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding-block:24px}
+header{border-bottom:1px solid var(--line)}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:#063477}
+a:focus-visible{outline:3px solid #d58612;outline-offset:5px}
+.brand{font-size:17px;font-weight:650;gap:10px;text-decoration:none;color:#132941}
+.brand svg{width:34px;height:34px}
+nav{font-size:15px;gap:22px}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{text-align:center;padding:52px 0 34px}
+.version{font-size:14px;letter-spacing:.045em;color:#295898;font-weight:650}
+h1{font-size:clamp(32px,5.1vw,60px);line-height:1.23;letter-spacing:-.038em;margin:12px 0 16px;text-wrap:balance}
+p{color:#445b73}
+.hero>p{max-width:750px;margin:auto;text-wrap:pretty;font-size:18px}
+.actions{justify-content:center;margin:26px 0 14px;gap:12px}
+.actions a{padding:10px 20px;border-radius:9px;text-decoration:none;background:white;border:1px solid #b4c9df;font-weight:600}
+.actions .primary{color:white;background:var(--blue);border-color:var(--blue)}
+.actions .primary:hover{background:#073b87}
+.actions a:hover{border-color:#115abb}
+small{font-size:14px;color:#4a6179}
+figure{max-width:990px;margin:auto}
+img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #cbd9e8;box-shadow:0 14px 40px #24447716}
+figcaption{margin-top:16px;font-size:14px;text-align:center;color:#4a6179}
+section{padding-block:48px}
+h2{font-size:clamp(23px,3vw,32px);line-height:1.35;margin-bottom:12px;letter-spacing:-.018em}
+.split{display:grid;grid-template-columns:1fr 1.6fr;gap:5%;align-items:center}
+p+p,li+li{margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:6%;border-top:1px solid var(--line)}
+.grid h2,article h2{font-size:23px}
+article{max-width:740px;margin:auto;padding:40px 0}
+article h1{font-size:36px}
+article h2{margin-top:32px}
+footer{font-size:14px;border-top:1px solid var(--line)}
+#en:not(:target),#en:target~#zh{display:none}
+@media(max-width:760px){.split,.grid{display:block}.split figure,.grid div+div{margin-top:24px}section{padding-block:32px}.hero{padding:30px 0}.hero>p{font-size:16px}header,footer{padding-block:16px}header{gap:12px}nav{gap:18px}.brand{font-size:16px}.actions a{width:100%;padding:10px}.hero small{display:block}h1{letter-spacing:-.025em}article h1{font-size:29px}}
+</style></head>
+<body><div id="en" lang="en"><header><a class="brand" href="./#en"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#115abb"/><path d="M10 13h15v18H10z" fill="#92c8ff"/><path d="M15 8h15v18H15z" fill="#fff"/><path d="M18 14h9m-9 4h9m-9 4h6" stroke="#115abb" stroke-width="2"/></svg>Markdown Visual Editor</a><nav aria-label="Navigation"><a class="" href="https://github.com/zhang19941016/md-reader-merger/releases/latest">Releases</a><a class="" href="mailto:470554287@qq.com">Support</a><a class="" href="#zh">简体中文</a></nav></header><main><div class="hero"><div class="version">v2.4.5　/　Windows 10 (2004+) · 11　/　x64</div><h1>Edit Markdown like a document</h1><p>Paste notes or AI responses, edit headings, tables and tasks, then save a Markdown file or export to Word or PDF.</p><div class="actions"><a class="primary" href="https://apps.microsoft.com/detail/9P6BR4B44BN5">Get it free on Microsoft Store</a><a class="" href="https://github.com/zhang19941016/md-reader-merger/releases/latest">Standalone installer & SHA-256</a></div><small>No account required. Edit offline. The EXE is unsigned. We recommend the Store edition.</small></div><figure><a href="reader.png"><img width="1920" height="1080" src="reader.png" alt="Navigate the outline and edit tables and tasks. Select the screenshot to enlarge."></a><figcaption>Navigate the outline and edit tables and tasks. Select the screenshot to enlarge.</figcaption></figure><section class="split"><div><h2>Review the pasted text</h2><p>Choose Paste as document and press Ctrl+V. Compare the original text with the formatted preview. Unwrap an outer Markdown code block if needed.</p><p>Check the preview, create the document and save with Ctrl+S. If the input is too large, cancel and paste in smaller sections.</p></div><figure><a href="paste.png"><img loading="lazy" width="1920" height="1080" src="paste.png" alt="Turn fenced Markdown into an editable document"></a><figcaption>Turn fenced Markdown into an editable document</figcaption></figure></section><section class="grid"><div><h2>Organize multiple files</h2><p>Drop Markdown files into tabs, review suggested headings, then arrange open tabs and preview the merged document. Originals stay intact.</p></div><div><h2>Share your work</h2><p>Import TXT and DOCX as copies. Copy rich text or export Word, PDF, HTML and TXT. Preview PDF pages and add watermarks.</p></div></section><section class="grid"><div><h2>What’s new in 2.4.5</h2><p>Fixed file opening failures and improved draft recovery. Unavailable recent files are hidden by default. Word exports preserve task states and independent list numbering.</p><p>Previously named MD阅读合并器. <a class="" href="https://github.com/zhang19941016/md-reader-merger/releases/latest">Read the release notes</a></p></div><div><h2>How to update</h2><p>Update the Store edition in Microsoft Store. Update now also opens the Store for the standalone edition. To keep using the EXE, save and close your documents and download the next EXE from GitHub Releases.</p><p>Update checks are manual by default. Optional automatic checks run at most once per day.</p></div></section></main><footer><a class="" href="privacy.html#en">Privacy</a><a class="" href="https://github.com/zhang19941016/md-reader-merger">GitHub</a><a class="" href="mailto:470554287@qq.com">470554287@qq.com</a></footer></div><div id="zh" lang="zh-CN"><header><a class="brand" href="./"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#115abb"/><path d="M10 13h15v18H10z" fill="#92c8ff"/><path d="M15 8h15v18H15z" fill="#fff"/><path d="M18 14h9m-9 4h9m-9 4h6" stroke="#115abb" stroke-width="2"/></svg>Markdown 可视化编辑器</a><nav aria-label="页面导航"><a class="" href="https://github.com/zhang19941016/md-reader-merger/releases/latest">版本记录</a><a class="" href="mailto:470554287@qq.com">反馈</a><a class="" href="#en">English</a></nav></header><main><div class="hero"><div class="version">v2.4.5　/　Windows 10 (2004+) · 11　/　x64</div><h1>像写普通文档一样编辑 Markdown</h1><p>把 AI 回答或笔记粘贴进来，直接改标题、表格和待办。保留 .md 原稿，也能导出 Word 和 PDF。</p><div class="actions"><a class="primary" href="https://apps.microsoft.com/detail/9P6BR4B44BN5">从 Microsoft Store 免费安装</a><a class="" href="https://github.com/zhang19941016/md-reader-merger/releases/latest">独立版下载与校验</a></div><small>无需账号，离线编辑。独立版 EXE 未签名，推荐使用商店版。</small></div><figure><a href="reader.png"><img width="1920" height="1080" src="reader.png" alt="用目录定位章节，直接编辑表格和待办。点击查看原图。"></a><figcaption>用目录定位章节，直接编辑表格和待办。点击查看原图。</figcaption></figure><section class="split"><div><h2>粘贴后，先看排版</h2><p>点击「粘贴为文档」，按 Ctrl+V。左边是原文，右边预览表格、列表和标题。整篇被代码框包住时，勾选「展开外层 Markdown 代码框」。</p><p>核对无误后创建文档，用 Ctrl+S 保存。若提示内容超限，请取消并分段粘贴。</p></div><figure><a href="paste.png"><img loading="lazy" width="1920" height="1080" src="paste.png" alt="从带代码框的 Markdown 生成可编辑文档"></a><figcaption>从带代码框的 Markdown 生成可编辑文档</figcaption></figure></section><section class="grid"><div><h2>多份资料，整理成一篇</h2><p>拖入多份 Markdown 文件，分标签编辑。用「识别标题」逐项确认层级，再从打开的标签添加内容、调整顺序、预览合并结果。源文件保持原样。</p></div><div><h2>把文档交给别人</h2><p>导入 TXT 或 DOCX 副本。复制整篇富文本，或导出 Word、PDF、HTML 和 TXT。PDF 可以逐页预览并加水印。</p></div></section><section class="grid"><div><h2>2.4.5 更新了什么</h2><p>修复最近记录写入失败导致的文件打开问题，改善连续打开与草稿恢复。最近文件默认隐藏失效项。修复 Word 导出时待办重复和列表编号错误。</p><p>原名 MD阅读合并器。<a class="" href="https://github.com/zhang19941016/md-reader-merger/releases/latest">查看完整更新记录</a></p></div><div><h2>怎样更新</h2><p>商店版通过 Microsoft Store 更新。独立版也会跳转到商店，如需继续使用 EXE，请保存文档并退出，再从 GitHub Releases 下载新版本。</p><p>默认手动检查，可在设置中开启每天最多一次的自动检查。</p></div></section></main><footer><a class="" href="privacy.html">隐私说明</a><a class="" href="https://github.com/zhang19941016/md-reader-merger">GitHub</a><a class="" href="mailto:470554287@qq.com">470554287@qq.com</a></footer></div></body></html>
